@@ -2,6 +2,10 @@
 
 All notable changes to `dashed-ecommerce-paynl` will be documented in this file.
 
+## v4.10.1 - 2026-12-01
+
+- Ontbrekende vertaalsleutel toegevoegd voor de melding over een terugbetaling die nog niet te koppelen is.
+
 ## v4.10.0 - 2026-11-25
 
 ### Changed
