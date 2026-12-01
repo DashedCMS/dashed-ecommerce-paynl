@@ -84,8 +84,8 @@ class PayNLSettingsPage extends Page
                 Select::make("paynl_parts_environment_{$site['id']}")
                     ->label(__('Pay.Parts-omgeving'))
                     ->options([
-                        'production' => 'Productie (parts.pay.nl)',
-                        'zero' => 'Zero, pre-productie (zero-parts.pay.nl)',
+                        'production' => __('Productie (parts.pay.nl)'),
+                        'zero' => __('Zero, pre-productie (zero-parts.pay.nl)'),
                     ])
                     ->default('production'),
                 Textarea::make("paynl_apple_domain_association_{$site['id']}")

@@ -27,5 +27,7 @@
     "Reden": "Reason",
     "Terugbetaald bij Pay.nl (totaal)": "Refunded at Pay.nl (total)",
     "Testmodus activeren": "Activate test mode",
-    "Pay.nl meldt :nieuw terugbetaald, nog niet te koppelen: :reden Wordt opnieuw geprobeerd tot :tot; past het dan nog niet, dan volgt een melding.": "Pay.nl reports :nieuw refunded, not yet matchable: :reden Will be retried until :tot; if it still does not fit by then, a notification follows."
+    "Pay.nl meldt :nieuw terugbetaald, nog niet te koppelen: :reden Wordt opnieuw geprobeerd tot :tot; past het dan nog niet, dan volgt een melding.": "Pay.nl reports :nieuw refunded, not yet matchable: :reden Will be retried until :tot; if it still does not fit by then, a notification follows.",
+    "Productie (parts.pay.nl)": "Production (parts.pay.nl)",
+    "Zero, pre-productie (zero-parts.pay.nl)": "Zero, pre-production (zero-parts.pay.nl)"
 }
