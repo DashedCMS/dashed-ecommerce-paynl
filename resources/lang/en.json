@@ -26,5 +26,6 @@
     "PayNL SL code": "PayNL SL code",
     "Reden": "Reason",
     "Terugbetaald bij Pay.nl (totaal)": "Refunded at Pay.nl (total)",
-    "Testmodus activeren": "Activate test mode"
+    "Testmodus activeren": "Activate test mode",
+    "Pay.nl meldt :nieuw terugbetaald, nog niet te koppelen: :reden Wordt opnieuw geprobeerd tot :tot; past het dan nog niet, dan volgt een melding.": "Pay.nl reports :nieuw refunded, not yet matchable: :reden Will be retried until :tot; if it still does not fit by then, a notification follows."
 }
