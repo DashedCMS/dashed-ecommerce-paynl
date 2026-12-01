@@ -2,6 +2,10 @@
 
 All notable changes to `dashed-ecommerce-paynl` will be documented in this file.
 
+## v4.10.2 - 2026-12-01
+
+- De opties van de Pay.Parts-omgeving zijn vertaalbaar, met Engelse vertaling.
+
 ## v4.10.1 - 2026-12-01
 
 - Ontbrekende vertaalsleutel toegevoegd voor de melding over een terugbetaling die nog niet te koppelen is.
